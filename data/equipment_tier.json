@@ -1,0 +1,82 @@
+[
+  {
+    "tier": 1,
+    "blueprint": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "blueprint_acc": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "credit": 0,
+    "credit_acc": 0,
+    "max_level": 0
+  },
+  {
+    "tier": 2,
+    "blueprint": [15, 0, 0, 0, 0, 0, 0, 0, 0],
+    "blueprint_acc": [15, 0, 0, 0, 0, 0, 0, 0, 0],
+    "credit": 1500,
+    "credit_acc": 1500,
+    "max_level": 20
+  },
+  {
+    "tier": 3,
+    "blueprint": [0, 20, 0, 0, 0, 0, 0, 0, 0],
+    "blueprint_acc": [15, 20, 0, 0, 0, 0, 0, 0, 0],
+    "credit": 10000,
+    "credit_acc": 11500,
+    "max_level": 30
+  },
+  {
+    "tier": 4,
+    "blueprint": [10, 0, 30, 0, 0, 0, 0, 0, 0],
+    "blueprint_acc": [25, 20, 30, 0, 0, 0, 0, 0, 0],
+    "credit": 25000,
+    "credit_acc": 36500,
+    "max_level": 40
+  },
+  {
+    "tier": 5,
+    "blueprint": [15, 20, 0, 35, 0, 0, 0, 0, 0],
+    "blueprint_acc": [40, 40, 30, 35, 0, 0, 0, 0, 0],
+    "credit": 50000,
+    "credit_acc": 86500,
+    "max_level": 45
+  },
+  {
+    "tier": 6,
+    "blueprint": [0, 5, 15, 0, 40, 0, 0, 0, 0],
+    "blueprint_acc": [40, 45, 45, 35, 40, 0, 0, 0, 0],
+    "credit": 75000,
+    "credit_acc": 161500,
+    "max_level": 50
+  },
+  {
+    "tier": 7,
+    "blueprint": [0, 0, 5, 15, 0, 40, 0, 0, 0],
+    "blueprint_acc": [40, 45, 50, 50, 40, 40, 0, 0, 0],
+    "credit": 100000,
+    "credit_acc": 261500,
+    "max_level": 55
+  },
+  {
+    "tier": 8,
+    "blueprint": [0, 0, 0, 5, 15, 0, 40, 0, 0],
+    "blueprint_acc": [40, 45, 50, 55, 55, 40, 40, 0, 0],
+    "credit": 125000,
+    "credit_acc": 386500,
+    "max_level": 60
+  },
+  {
+    "tier": 9,
+    "blueprint": [0, 0, 0, 0, 10, 15, 0, 50, 0],
+    "blueprint_acc": [40, 45, 50, 55, 65, 55, 40, 50, 0],
+    "credit": 150000,
+    "credit_acc": 536500,
+    "max_level": 65
+  },
+  {
+    "tier": 10,
+    "blueprint": [0, 0, 0, 0, 0, 10, 20, 0, 60],
+    "blueprint_acc": [40, 45, 50, 55, 65, 65, 60, 50, 60],
+    "credit": 175000,
+    "credit_acc": 711500,
+    "max_level": 70
+  }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "level": 1,
+    "exp": 0,
+    "exp_acc": 0,
+    "credit": 0,
+    "credit_acc": 0
+  },
+  {
+    "level": 2,
+    "exp": 25,
+    "exp_acc": 25,
+    "credit": 4500,
+    "credit_acc": 4500
+  },
+  {
+    "level": 3,
+    "exp": 30,
+    "exp_acc": 55,
+    "credit": 5400,
+    "credit_acc": 9900
+  },
+  {
+    "level": 4,
+    "exp": 35,
+    "exp_acc": 90,
+    "credit": 6300,
+    "credit_acc": 16200
+  },
+  {
+    "level": 5,
+    "exp": 40,
+    "exp_acc": 130,
+    "credit": 7200,
+    "credit_acc": 23400
+  },
+  {
+    "level": 6,
+    "exp": 45,
+    "exp_acc": 175,
+    "credit": 8100,
+    "credit_acc": 31500
+  },
+  {
+    "level": 7,
+    "exp": 50,
+    "exp_acc": 225,
+    "credit": 9000,
+    "credit_acc": 40500
+  },
+  {
+    "level": 8,
+    "exp": 55,
+    "exp_acc": 280,
+    "credit": 9900,
+    "credit_acc": 50400
+  },
+  {
+    "level": 9,
+    "exp": 60,
+    "exp_acc": 340,
+    "credit": 10800,
+    "credit_acc": 61200
+  },
+  {
+    "level": 10,
+    "exp": 65,
+    "exp_acc": 405,
+    "credit": 11700,
+    "credit_acc": 72900
+  },
+  {
+    "level": 11,
+    "exp": 70,
+    "exp_acc": 475,
+    "credit": 12600,
+    "credit_acc": 85500
+  },
+  {
+    "level": 12,
+    "exp": 80,
+    "exp_acc": 555,
+    "credit": 14400,
+    "credit_acc": 99900
+  },
+  {
+    "level": 13,
+    "exp": 90,
+    "exp_acc": 645,
+    "credit": 16200,
+    "credit_acc": 116100
+  },
+  {
+    "level": 14,
+    "exp": 100,
+    "exp_acc": 745,
+    "credit": 18000,
+    "credit_acc": 134100
+  },
+  {
+    "level": 15,
+    "exp": 110,
+    "exp_acc": 855,
+    "credit": 19800,
+    "credit_acc": 153900
+  },
+  {
+    "level": 16,
+    "exp": 120,
+    "exp_acc": 975,
+    "credit": 21600,
+    "credit_acc": 175500
+  },
+  {
+    "level": 17,
+    "exp": 130,
+    "exp_acc": 1105,
+    "credit": 23400,
+    "credit_acc": 198900
+  },
+  {
+    "level": 18,
+    "exp": 140,
+    "exp_acc": 1245,
+    "credit": 25200,
+    "credit_acc": 224100
+  },
+  {
+    "level": 19,
+    "exp": 150,
+    "exp_acc": 1395,
+    "credit": 27000,
+    "credit_acc": 251100
+  },
+  {
+    "level": 20,
+    "exp": 160,
+    "exp_acc": 1555,
+    "credit": 28800,
+    "credit_acc": 279900
+  },
+  {
+    "level": 21,
+    "exp": 170,
+    "exp_acc": 1725,
+    "credit": 30600,
+    "credit_acc": 310500
+  },
+  {
+    "level": 22,
+    "exp": 190,
+    "exp_acc": 1915,
+    "credit": 34200,
+    "credit_acc": 344700
+  },
+  {
+    "level": 23,
+    "exp": 210,
+    "exp_acc": 2125,
+    "credit": 37800,
+    "credit_acc": 382500
+  },
+  {
+    "level": 24,
+    "exp": 230,
+    "exp_acc": 2355,
+    "credit": 41400,
+    "credit_acc": 423900
+  },
+  {
+    "level": 25,
+    "exp": 250,
+    "exp_acc": 2605,
+    "credit": 45000,
+    "credit_acc": 468900
+  },
+  {
+    "level": 26,
+    "exp": 270,
+    "exp_acc": 2875,
+    "credit": 48600,
+    "credit_acc": 517500
+  },
+  {
+    "level": 27,
+    "exp": 310,
+    "exp_acc": 3185,
+    "credit": 55800,
+    "credit_acc": 573300
+  },
+  {
+    "level": 28,
+    "exp": 350,
+    "exp_acc": 3535,
+    "credit": 63000,
+    "credit_acc": 636300
+  },
+  {
+    "level": 29,
+    "exp": 390,
+    "exp_acc": 3925,
+    "credit": 70200,
+    "credit_acc": 706500
+  },
+  {
+    "level": 30,
+    "exp": 430,
+    "exp_acc": 4355,
+    "credit": 77400,
+    "credit_acc": 783900
+  },
+  {
+    "level": 31,
+    "exp": 470,
+    "exp_acc": 4825,
+    "credit": 84600,
+    "credit_acc": 868500
+  },
+  {
+    "level": 32,
+    "exp": 530,
+    "exp_acc": 5355,
+    "credit": 95400,
+    "credit_acc": 963900
+  },
+  {
+    "level": 33,
+    "exp": 590,
+    "exp_acc": 5945,
+    "credit": 106200,
+    "credit_acc": 1070100
+  },
+  {
+    "level": 34,
+    "exp": 650,
+    "exp_acc": 6595,
+    "credit": 117000,
+    "credit_acc": 1187100
+  },
+  {
+    "level": 35,
+    "exp": 710,
+    "exp_acc": 7305,
+    "credit": 127800,
+    "credit_acc": 1314900
+  },
+  {
+    "level": 36,
+    "exp": 770,
+    "exp_acc": 8075,
+    "credit": 138600,
+    "credit_acc": 1453500
+  },
+  {
+    "level": 37,
+    "exp": 830,
+    "exp_acc": 8905,
+    "credit": 149400,
+    "credit_acc": 1602900
+  },
+  {
+    "level": 38,
+    "exp": 890,
+    "exp_acc": 9795,
+    "credit": 160200,
+    "credit_acc": 1763100
+  },
+  {
+    "level": 39,
+    "exp": 950,
+    "exp_acc": 10745,
+    "credit": 171000,
+    "credit_acc": 1934100
+  },
+  {
+    "level": 40,
+    "exp": 1010,
+    "exp_acc": 11755,
+    "credit": 181800,
+    "credit_acc": 2115900
+  },
+  {
+    "level": 41,
+    "exp": 1070,
+    "exp_acc": 12825,
+    "credit": 192600,
+    "credit_acc": 2308500
+  },
+  {
+    "level": 42,
+    "exp": 1155,
+    "exp_acc": 13980,
+    "credit": 207900,
+    "credit_acc": 2516400
+  },
+  {
+    "level": 43,
+    "exp": 1240,
+    "exp_acc": 15220,
+    "credit": 223200,
+    "credit_acc": 2739600
+  },
+  {
+    "level": 44,
+    "exp": 1325,
+    "exp_acc": 16545,
+    "credit": 238500,
+    "credit_acc": 2978100
+  },
+  {
+    "level": 45,
+    "exp": 1410,
+    "exp_acc": 17955,
+    "credit": 253800,
+    "credit_acc": 3231900
+  },
+  {
+    "level": 46,
+    "exp": 1495,
+    "exp_acc": 19450,
+    "credit": 269100,
+    "credit_acc": 3501000
+  },
+  {
+    "level": 47,
+    "exp": 1580,
+    "exp_acc": 21030,
+    "credit": 284400,
+    "credit_acc": 3785400
+  },
+  {
+    "level": 48,
+    "exp": 1665,
+    "exp_acc": 22695,
+    "credit": 299700,
+    "credit_acc": 4085100
+  },
+  {
+    "level": 49,
+    "exp": 1750,
+    "exp_acc": 24445,
+    "credit": 315000,
+    "credit_acc": 4400100
+  },
+  {
+    "level": 50,
+    "exp": 1835,
+    "exp_acc": 26280,
+    "credit": 330300,
+    "credit_acc": 4730400
+  },
+  {
+    "level": 51,
+    "exp": 1920,
+    "exp_acc": 28200,
+    "credit": 345600,
+    "credit_acc": 5076000
+  },
+  {
+    "level": 52,
+    "exp": 2005,
+    "exp_acc": 30205,
+    "credit": 360900,
+    "credit_acc": 5436900
+  },
+  {
+    "level": 53,
+    "exp": 2090,
+    "exp_acc": 32295,
+    "credit": 376200,
+    "credit_acc": 5813100
+  },
+  {
+    "level": 54,
+    "exp": 2175,
+    "exp_acc": 34470,
+    "credit": 391500,
+    "credit_acc": 6204600
+  },
+  {
+    "level": 55,
+    "exp": 2260,
+    "exp_acc": 36730,
+    "credit": 406800,
+    "credit_acc": 6611400
+  },
+  {
+    "level": 56,
+    "exp": 2345,
+    "exp_acc": 39075,
+    "credit": 422100,
+    "credit_acc": 7033500
+  },
+  {
+    "level": 57,
+    "exp": 2460,
+    "exp_acc": 41535,
+    "credit": 442800,
+    "credit_acc": 7476300
+  },
+  {
+    "level": 58,
+    "exp": 2575,
+    "exp_acc": 44110,
+    "credit": 463500,
+    "credit_acc": 7939800
+  },
+  {
+    "level": 59,
+    "exp": 2690,
+    "exp_acc": 46800,
+    "credit": 484200,
+    "credit_acc": 8424000
+  },
+  {
+    "level": 60,
+    "exp": 2805,
+    "exp_acc": 49605,
+    "credit": 504900,
+    "credit_acc": 8928900
+  }
+]

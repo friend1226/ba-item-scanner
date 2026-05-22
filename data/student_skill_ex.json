@@ -1,0 +1,57 @@
+[
+  {
+    "level": 1,
+    "bd": [0, 0, 0, 0],
+    "bd_acc": [0, 0, 0, 0],
+    "opaque_main": [0, 0, 0, 0],
+    "opaque_main_acc": [0, 0, 0, 0],
+    "opaque_sub": [0, 0, 0, 0],
+    "opaque_sub_acc": [0, 0, 0, 0],
+    "credit": 0,
+    "credit_acc": 0
+  },
+  {
+    "level": 2,
+    "bd": [12, 0, 0, 0],
+    "bd_acc": [12, 0, 0, 0],
+    "opaque_main": [1, 0, 0, 0],
+    "opaque_main_acc": [1, 0, 0, 0],
+    "opaque_sub": [0, 0, 0, 0],
+    "opaque_sub_acc": [0, 0, 0, 0],
+    "credit": 80000,
+    "credit_acc": 80000
+  },
+  {
+    "level": 3,
+    "bd": [18, 12, 0, 0],
+    "bd_acc": [30, 12, 0, 0],
+    "opaque_main": [0, 1, 0, 0],
+    "opaque_main_acc": [1, 1, 0, 0],
+    "opaque_sub": [1, 0, 0, 0],
+    "opaque_sub_acc": [1, 0, 0, 0],
+    "credit": 500000,
+    "credit_acc": 580000
+  },
+  {
+    "level": 4,
+    "bd": [0, 18, 12, 0],
+    "bd_acc": [30, 30, 12, 0],
+    "opaque_main": [0, 0, 1, 0],
+    "opaque_main_acc": [1, 1, 1, 0],
+    "opaque_sub": [0, 1, 0, 0],
+    "opaque_sub_acc": [1, 1, 0, 0],
+    "credit": 3000000,
+    "credit_acc": 3580000
+  },
+  {
+    "level": 5,
+    "bd": [0, 0, 18, 8],
+    "bd_acc": [30, 30, 30, 8],
+    "opaque_main": [0, 0, 0, 1],
+    "opaque_main_acc": [1, 1, 1, 1],
+    "opaque_sub": [0, 0, 1, 0],
+    "opaque_sub_acc": [1, 1, 1, 0],
+    "credit": 10000000,
+    "credit_acc": 13580000
+  }
+]

@@ -1,0 +1,8 @@
+windows-capture
+pynput
+pygetwindow
+opencv-python
+easyocr
+pandas
+openpyxl
+rapidfuzz
